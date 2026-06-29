@@ -1,0 +1,27 @@
+# Disk DescriptorFile
+version=1
+encoding="windows-1251"
+CID=e2f55ebb
+parentCID=ffffffff
+createType="twoGbMaxExtentSparse"
+
+# Extent description
+RW 8323072 SPARSE "bogdanov_mai-s001.vmdk"
+RW 8323072 SPARSE "bogdanov_mai-s002.vmdk"
+RW 8323072 SPARSE "bogdanov_mai-s003.vmdk"
+RW 8323072 SPARSE "bogdanov_mai-s004.vmdk"
+RW 8323072 SPARSE "bogdanov_mai-s005.vmdk"
+RW 327680 SPARSE "bogdanov_mai-s006.vmdk"
+
+# The Disk Data Base 
+#DDB
+
+ddb.adapterType = "lsilogic"
+ddb.geometry.cylinders = "2610"
+ddb.geometry.heads = "255"
+ddb.geometry.sectors = "63"
+ddb.longContentID = "5cd5ddfab4b150798085038ee2f55ebb"
+ddb.toolsInstallType = "4"
+ddb.toolsVersion = "13322"
+ddb.uuid = "60 00 C2 95 0e 68 0c 9c-a5 de ab 2a 85 a8 5c 62"
+ddb.virtualHWVersion = "17"
